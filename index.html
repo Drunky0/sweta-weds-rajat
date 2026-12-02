@@ -115,6 +115,7 @@ h2{font:400 clamp(44px,7vw,64px)/1.05 "Great Vibes",cursive;color:var(--mar);tex
 .haldi{--c:linear-gradient(120deg,#fff4c9,#ffe08a)}
 .mehandi{--c:linear-gradient(120deg,#eef3d8,#d3e0a5)}
 .chak{--c:linear-gradient(120deg,#fde6dc,#f6c3b0)}
+.dinner{--c:linear-gradient(120deg,#fff1e0,#f3d6b0)}
 .barat{--c:linear-gradient(120deg,#fbecc8,#efcf86)}
 .vidai{--c:radial-gradient(circle at 80% 20%,#3a1224,var(--night) 70%);border-color:#5e2a3a}
 .vidai h4{color:var(--gold3)}
@@ -169,6 +170,13 @@ h2{font:400 clamp(44px,7vw,64px)/1.05 "Great Vibes",cursive;color:var(--mar);tex
 .host p{margin:6px 0 0;font:15px/1.5 Marcellus,serif;color:var(--mute)}
 .host .tel{font:19px Marcellus,serif;color:var(--ink);white-space:nowrap}
 .host .btns{margin-top:16px}
+.shloka{font:17px/1.6 "Tiro Devanagari Hindi",serif;color:#7a1328;margin:0 0 10px}
+.contacts{max-width:860px;margin:28px auto 0;text-align:center}
+.contacts h3{font:15px Marcellus,serif;color:var(--gold);margin:0 0 12px;font-weight:400}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.nums a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:99px;border:1px solid var(--gold2);background:var(--paper);font:600 21px "Cormorant Garamond",serif;font-variant-numeric:lining-nums tabular-nums;color:var(--mar);text-decoration:none;white-space:nowrap}
+.nums a:hover,.nums a:focus-visible{background:var(--mar);color:#fff6e4;outline:none}
+@media(max-width:600px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 footer{text-align:center;padding:44px 16px 56px;background:var(--night);color:#e8cfa9;font:15px Marcellus,serif}
 footer b{display:block;font:400 48px/1.1 "Great Vibes",cursive;color:var(--gold3)}
 footer p{margin:6px 0 0}
@@ -235,6 +243,8 @@ footer p{margin:6px 0 0}
 
 <section class="band invite" id="invite" aria-label="Invitation">
   <div class="letter rv">
+    <p class="shloka">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभः।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+    <p class="soft" style="margin-bottom:10px">With heavenly blessings of God</p>
     <p class="lead">Lt. Maya Devi &amp; Mr. Tej Singh</p>
     <p class="soft">solicit your gracious presence on the auspicious occasion of the</p>
     <p class="cap">Wedding Ceremony</p>
@@ -243,7 +253,7 @@ footer p{margin:6px 0 0}
     <p class="rel">Grand D/o Late Smt. Birhma &amp; Late Capt. Nand Ram</p>
     <p class="with">with</p>
     <p class="who">Rajat</p>
-    <p class="rel">S/o Mrs. Sunita Devi &amp; Mr. Manoj Kumar Ji of Faridabad</p>
+    <p class="rel">S/o Mrs. Sunita Devi &amp; Mr. Manoj Kumar Ji<br>RPS Palam, Sec.-88, Faridabad</p>
     <svg class="orn" viewBox="0 0 180 18" aria-hidden="true"><path d="M0 9h62M118 9h62" stroke="currentColor"/><path d="M90 1l8 8-8 8-8-8z M70 9c6-6 10-6 14 0-4 6-8 6-14 0z M110 9c-6-6-10-6-14 0 4 6 8 6 14 0z" fill="currentColor"/></svg>
   </div>
 </section>
@@ -265,10 +275,11 @@ footer p{margin:6px 0 0}
       <div class="day rv">
         <h3><small>Day two</small>Friday, 11 December</h3>
         <ul class="evs">
+          <li class="ev dinner"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="36" r="22" fill="#fff8ea" stroke="#a87a2f" stroke-width="2.5"/><circle cx="32" cy="36" r="15" fill="none" stroke="#d9b36a" stroke-width="1.5"/><circle cx="25" cy="32" r="5" fill="#e8a317"/><circle cx="38" cy="31" r="4.5" fill="#b5452c"/><circle cx="33" cy="42" r="5" fill="#7d962f"/><path d="M8 10v14M5 10v8a3 3 0 0 0 6 0v-8M56 10c-4 2-5 8-3 13h3v12" fill="none" stroke="#7a1328" stroke-width="2.2" stroke-linecap="round"/></svg><div><h4>Dinner</h4><p>Please join us for the wedding feast</p></div><time>4:00 pm</time></li>
           <li class="ev barat"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="18" width="36" height="34" rx="16" fill="#7a1328"/><ellipse cx="32" cy="18" rx="18" ry="6" fill="#a87a2f"/><ellipse cx="32" cy="52" rx="18" ry="6" fill="#a87a2f"/><path d="M16 26l32 18M48 26L16 44" stroke="#f3dca4" stroke-width="2"/><path d="M4 10l14 10M60 10L46 20" stroke="#4e0a18" stroke-width="3" stroke-linecap="round"/></svg><div><h4>Reception of Barat</h4><p>Welcoming the groom’s procession</p></div><time>5:00 pm</time></li>
           <li class="ev vidai" id="vidai"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M40 10a20 20 0 1 0 14 34A24 24 0 0 1 40 10z" fill="#f3dca4"/><g fill="#fff3d0"><circle cx="16" cy="14" r="1.8"/><circle cx="52" cy="54" r="1.5"/><circle cx="10" cy="44" r="1.2"/></g></svg><div><h4>Vidai</h4><p>Farewell under the stars</p></div><time>Taaron ki chhaon mein</time></li>
         </ul>
-        <div class="cal"><a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding%20of%20Sweta%20%26%20Rajat&amp;dates=20261211T113000Z/20261211T183000Z&amp;location=A-100%20Parsvnath%20City%2C%20Dharuhera&amp;details=Reception%20of%20Barat%205%3A00%20pm.%20Vidai%20under%20the%20stars."><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Save the wedding day</a></div>
+        <div class="cal"><a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding%20of%20Sweta%20%26%20Rajat&amp;dates=20261211T103000Z/20261211T183000Z&amp;location=A-100%20Parsvnath%20City%2C%20Dharuhera&amp;details=Dinner%204%3A00%20pm.%20Reception%20of%20Barat%205%3A00%20pm.%20Vidai%20under%20the%20stars."><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Save the wedding day</a></div>
       </div>
     </div>
   </div>
@@ -292,9 +303,9 @@ footer p{margin:6px 0 0}
     </svg>
     <div class="vtxt rv">
       <h2 id="vh" style="text-align:inherit">The Venue</h2>
-      <small>Both days at</small>
+      <small>Both days at our residence</small>
       <strong>A-100 Parsvnath City</strong>
-      <em>Dharuhera</em>
+      <em>N.H.-8, Near Police Station, Dharuhera, Rewari (Haryana)</em>
       <p>The celebrations begin with Haldi on Thursday morning and end with the Vidai under the stars on Friday night.</p>
       <div class="btns">
         <a class="btn fill" href="https://maps.app.goo.gl/JwnyK852aqV1f1vM6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Get directions</a>
@@ -315,8 +326,8 @@ footer p{margin:6px 0 0}
 </section>
 
 <section class="band" id="rsvp" aria-labelledby="rh" style="padding-top:0">
-  <h2 id="rh">A Cordial Invitation From</h2>
-  <p class="sub">For any help or to confirm your presence</p>
+  <h2 id="rh">Awaiting Your Presence</h2>
+  <p class="sub">A cordial invitation from</p>
   <div class="hosts">
     <div class="host rv">
       <h3>Mahavir Singh <small>(Akera)</small></h3>
@@ -329,10 +340,15 @@ footer p{margin:6px 0 0}
     </div>
     <div class="host rv">
       <h3>Shoorvir Singh</h3>
-      <p>With love and warm regards</p>
+      <p>Residence: A-100, Parsvnath City, Dharuhera</p>
       <p class="tel">&nbsp;</p>
       <div class="btns"><a class="btn" href="#events">See the programme</a></div>
     </div>
+  </div>
+
+  <div class="contacts rv">
+    <h3>Contact numbers</h3>
+    <div class="nums"><a href="tel:+919416063252">94160 63252</a><a href="tel:+919811046543">98110 46543</a><a href="tel:+919950880009">99508 80009</a><a href="tel:+919812386004">98123 86004</a><a href="tel:+919950111111">99501 11111</a><a href="tel:+919610802609">96108 02609</a></div>
   </div>
 </section>
 
